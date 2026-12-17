@@ -1,6 +1,6 @@
 ### Harikewal Kushwaha
 
-Senior Backend Engineer with 12+ years in Python and PHP. Delhi NCR, India.
+Senior Backend Engineer with 12+ years of experience, working in PHP and Python. Delhi NCR, India.
 
 I build backend systems for enterprise SaaS. At Hotelogix I own the reporting layer of a cloud hotel PMS used by 500+ hotels: 250+ business reports, 50+ BigQuery report models and 20+ Superset dashboards. I also work on Hotelogix3, the company's PHP-to-Python (Flask) microservices rewrite. Earlier, I led a four-member team that built government portals for the Bureau of Indian Standards.
 
